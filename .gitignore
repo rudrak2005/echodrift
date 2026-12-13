@@ -1,0 +1,14 @@
+node_modules/
+dist/
+stats.html
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+.wrangler/
+day1-scaffold-backup-*/
+day2-fixed-math-backup-*/
+day*-backup-*/
+
+.vitest/

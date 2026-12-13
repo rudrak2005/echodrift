@@ -1,0 +1,32 @@
+{
+  "name": "echodrift",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview",
+    "size:check": "node scripts/check-size.mjs",
+    "urls:check": "node scripts/check-external-urls.mjs",
+    "analyze": "vite build --mode analyze",
+    "pages:deploy": "npm run build && npx wrangler@latest pages deploy dist --project-name=echodrift",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "bench": "vitest bench --run",
+    "sim:headless": "node tools/validator-runner.mjs"
+  },
+  "dependencies": {
+    "pixi.js": "8.22.0"
+  },
+  "devDependencies": {
+    "rollup-plugin-visualizer": "^5.12.0",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}
